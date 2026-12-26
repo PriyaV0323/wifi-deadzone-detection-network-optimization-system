@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Signal maths (thresholds, interpolation, dead zone grouping, placement search) lives in src/lib/wifi.ts as pure functions with tests in src/test; UI components only call it. Why: the rules stay testable and in one place.
