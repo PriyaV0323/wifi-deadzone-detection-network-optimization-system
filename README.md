@@ -1,24 +1,24 @@
-# WiFi Deadzone Detection Network Optimization System
+# WiFi Deadzone Detection & Network Optimization System
 
-connect to my github id and create a project name as wifi deadzone detection network optimization system and deploy it with git hub idhttps://github.com/PriyaV0323
+**[📶 Open the Live WiFi Deadzone Detection Demo](https://priyav0323.github.io/wifi-deadzone-detection-network-optimization-system/)**
 
-This project was built with [Lovable](https://lovable.dev).
+A browser-based project for visualizing WiFi signal strength, identifying weak coverage areas and exploring network optimization suggestions.
 
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/ff05f608-8334-4ded-ac38-6e17385dca83).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## Main features
+- WiFi signal strength readings (RSSI / dBm)
+- Good, fair, weak and dead-zone classification
+- Coverage visualization on a floor plan
+- Dead-zone detection and router / extender placement suggestions
 
 ## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+This project uses React, TypeScript, Vite and TanStack Start.
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+bun install
+bun run dev
 ```
+
+## GitHub Pages deployment
+The home page is statically prerendered during the GitHub Actions build. The workflow is in `.github/workflows/pages.yml`.
+
+**Note:** GitHub Pages serves the static demo. Any feature that requires a server runtime or external secrets will need a separate backend host.
